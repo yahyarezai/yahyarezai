@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://itsyaya.io">
+  <a href="https://yahya-studio.online">
     <img src="https://user-images.githubusercontent.com/74038190/241765440-80728820-e06b-4f96-9c9e-9df46f0cc0a5.gif" alt="Banner" />
   </a>
 </p>
@@ -9,7 +9,7 @@
 <img align="right" alt="Coding" width="450" src="https://thumbs.gfycat.com/AgonizingEvenHoiho-size_restricted.gif">
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=itsyaya&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=yahyarezai&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
 ---
@@ -47,13 +47,13 @@ When I'm not coding, I'm learning new technologies, studying IT, and working on 
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itsyaya&show_icons=true&locale=en" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=yahyarezai&show_icons=true&locale=en" alt="stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsyaya" alt="streak stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yahyarezai" alt="streak stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=itsyaya&show_icons=true&locale=en&layout=compact" alt="top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yahyarezai&show_icons=true&locale=en&layout=compact" alt="top languages" />
 </p>
