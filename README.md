@@ -18,9 +18,9 @@
 <!-- ==================== SOCIAL LINKS ==================== -->
 
 <p align="center">
-  <a href="https://yahya-studio.online/"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/yahyarezai"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://zovik.app/"><img src="https://img.shields.io/badge/Zovik-238636?style=flat-square&logo=googlechrome&logoColor=white" alt="Zovik"/></a>
+  <a href="https://yahya-studio.online/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/yahyarezai" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://zovik.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Zovik-238636?style=flat-square&logo=googlechrome&logoColor=white" alt="Zovik"/></a>
 </p>
 
 ---
@@ -53,7 +53,7 @@ You might be here because of one of my projects.
 An AI-powered productivity platform that helps users prioritize tasks, achieve goals and manage their focus through personalized daily plans, intelligent recommendations and progress analytics.
 </p>
 
-<a href="https://zovik.app/">
+<a href="https://zovik.app/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/Visit_Website-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit Website"/>
 </a>
 
@@ -69,7 +69,7 @@ An AI-powered productivity platform that helps users prioritize tasks, achieve g
 An AI-powered job application assistant built with Java and Spring Boot, designed to simplify the application process and help job seekers prepare their applications more efficiently.
 </p>
 
-<a href="https://github.com/yahyarezai/ApplyGenie">
+<a href="https://github.com/yahyarezai/ApplyGenie" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/View_Repository-30363D?style=flat-square&logo=github&logoColor=white" alt="View Repository"/>
 </a>
 
@@ -77,7 +77,7 @@ An AI-powered job application assistant built with Java and Spring Boot, designe
 </tr>
 </table>
 
-More about my work at <a href="https://yahya-studio.online/">
+More about my work at <a href="https://yahya-studio.online/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/Yahya_Studio_Online-24292F?style=flat-square&logo=googlechrome&logoColor=white" height="20" alt="Yahya Studio Online"/>
 </a>
 
