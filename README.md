@@ -37,7 +37,6 @@ public class Yahya {
         "Software Development",
         "Network & Infrastructure Security",
         "Cybersecurity",
-        "Ethical Hacking",
         "Entrepreneurship"
     };
 
@@ -56,11 +55,11 @@ public class Yahya {
 
 - 🎓 Currently studying Information Technology
 - 💻 Building practical software applications
-- 🔐 Exploring cybersecurity and ethical hacking
+- 🔐 Exploring cybersecurity 
 - 🌐 Interested in networking and IT infrastructure
 - 🛠️ Hands-on experience with hardware, system installation, and troubleshooting
 - 🚀 Interested in entrepreneurship and building digital products
-- 🤝 Open to collaboration and dual study opportunities in IT
+- 🤝 Open to collaboration
 
 ---
 
@@ -113,7 +112,6 @@ An AI-powered job application assistant designed to simplify and improve the job
 - Spring Boot backend
 - AI-powered functionality
 - Job application automation
-- Public source code
 
 <p align="center">
   <a href="https://github.com/yahyarezai/ApplyGenie">
@@ -193,65 +191,15 @@ An AI-powered job application assistant designed to simplify and improve the job
   <img src="https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white"/>
 </p>
 
-### Areas of Interest
-
-- Network and infrastructure security
-- Ethical hacking and penetration testing
-- Linux security and file permissions
-- Network traffic analysis
-- Port scanning and service discovery
-- Cryptography fundamentals
-- System hardening
-
-### Hands-on Learning
-
-| Platform | Challenge | Status |
-|---|---|---|
-| [OverTheWire](https://overthewire.org/wargames/bandit/) | Bandit | ✅ Completed |
-| Cybersecurity Labs | Practical security exercises | 📚 Learning |
-| Networking Labs | Network configuration and security | 📚 Learning |
-
----
-
-## 🖥️ Practical IT Experience
-
-My practical IT experience includes:
-
-- Computer and laptop hardware diagnostics
-- Hardware upgrades and component replacement
-- SSD and HDD installation
-- Windows and macOS installation
-- Bootable USB creation
-- Driver installation and system updates
-- Data migration and backup
-- Malware identification and removal
-- Network and connectivity troubleshooting
-- Technical support and customer service
-
----
-
-## 🎯 Current Focus
-
-- [x] Complete OverTheWire Bandit
-- [ ] Strengthen Java and Spring Boot knowledge
-- [ ] Improve Linux system administration
-- [ ] Develop advanced networking skills
-- [ ] Explore network security and ethical hacking
-- [ ] Build and improve real-world software products
-- [ ] Contribute to open-source projects
-- [ ] Prepare for a dual study program in IT
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=yahyarezai&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yahyarezai&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8" alt="Top Languages"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yahyarezai&theme=github_dark" alt="GitHub Stats"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yahyarezai&theme=github_dark" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=yahyarezai&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+  <img width="85%" src="https://streak-stats.demolab.com?user=yahyarezai&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -259,7 +207,7 @@ My practical IT experience includes:
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yahyarezai&bg_color=0d1117&color=38bdf8&line=0891b2&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yahyarezai&theme=github_dark" alt="Contribution Activity"/>
 </p>
 
 ---
