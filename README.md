@@ -1,75 +1,40 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111113,50:40382C,100:927B53&height=200&section=header&text=Beyond%20the%20Code.&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Software%20%7C%20Systems%20%7C%20Security&descAlignY=55&descSize=17" width="100%" alt="Beyond the Code"/>
+  <img src="./banner.svg" width="100%" alt="Beyond the Code — Software, Systems and Security"/>
 </p>
 
 <p align="center">
-  <a href="https://yahya-studio.online/"><img src="https://img.shields.io/badge/Portfolio-514537?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/yahyarezai"><img src="https://img.shields.io/badge/LinkedIn-514537?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://zovik.app/"><img src="https://img.shields.io/badge/Zovik-514537?style=flat-square&logo=googlechrome&logoColor=white" alt="Zovik"/></a>
+  <a href="https://yahya-studio.online/"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/yahyarezai"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square" alt="LinkedIn"/></a>
+  <a href="https://zovik.app/"><img src="https://img.shields.io/badge/Zovik-238636?style=flat-square&logo=googlechrome&logoColor=white" alt="Zovik"/></a>
 </p>
 
 ---
-### Hey, I'm Yahya,
+
+### Hi there 
+
+I'm an IT student and developer based in Berlin, Germany.
+
 You might be here because of one of my projects:
 
-- 🌐 [**Zovik**](https://zovik.app/) — An independently developed digital product.
-- ⚡ [**ApplyGenie**](https://github.com/yahyarezai/ApplyGenie) — An AI-powered job application assistant built with Java and Spring Boot.
-- 👨‍💻 [**Yahya**](https://yahya-studio.online/) — My personal portfolio and other projects.
+- [**Zovik**](https://zovik.app/) — A live digital product.
+- [**ApplyGenie**](https://github.com/yahyarezai/ApplyGenie) — An AI-powered job application assistant built with Java and Spring Boot.
 
 ---
 
-## 👨‍💻 About
+## About
 
 ```java
 public class Yahya {
-    String role     = "IT Student & Developer";
-    String[] focus  = {"Software Development", "Networking", "Cybersecurity"};
-    String[] stack  = {"Java", "Python", "JavaScript", "Linux"};
-    String[] learning = {"Spring Boot", "Network Security"};
-    String mindset  = "Learn. Build. Improve.";
+    String role = "IT Student & Developer";
+    String[] focus = {"Software Development", "Networking", "Cybersecurity"};
+    String[] stack = {"Java", "Python", "JavaScript", "Linux"};
+    String mindset = "Learn. Build. Improve.";
 }
 ```
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🌐 Zovik</h3>
-
-<img src="https://img.shields.io/badge/Live_Product-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/Private_Repository-30363D?style=flat-square"/>
-
-<p>An independent digital product reflecting my interest in web development, product design, and entrepreneurship.</p>
-
-<a href="https://zovik.app">
-  <img src="https://img.shields.io/badge/Visit_Website-0891B2?style=flat-square&logo=googlechrome&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>⚡ ApplyGenie</h3>
-
-<img src="https://img.shields.io/badge/Java_17-E76F00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-
-<p>An AI-powered job application assistant designed to simplify the job application process.</p>
-
-<a href="https://github.com/yahyarezai/ApplyGenie">
-  <img src="https://img.shields.io/badge/View_Repository-30363D?style=flat-square&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages** &nbsp;
 ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white)
@@ -85,25 +50,22 @@ public class Yahya {
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 
-**Backend** &nbsp;
+**Backend & Databases** &nbsp;
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Rails](https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
+![Rails](https://img.shields.io/badge/Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Systems** &nbsp;
+**Operating Systems** &nbsp;
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 **Networking & Security** &nbsp;
 ![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-475569?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004B87?style=flat-square)
-![SSH](https://img.shields.io/badge/SSH-30363D?style=flat-square)
-![OpenSSL](https://img.shields.io/badge/OpenSSL-721412?style=flat-square&logo=openssl&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-465B80?style=flat-square)
+![SSH](https://img.shields.io/badge/SSH-333333?style=flat-square)
 
 **Development Tools** &nbsp;
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -113,27 +75,18 @@ public class Yahya {
 
 ---
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/yahyarezai">
-    <img width="80%" src="https://streak-stats.demolab.com?user=yahyarezai&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-  </a>
+  <img src="https://streak-stats.demolab.com?user=yahyarezai&theme=github-dark-blue&hide_border=true&background=00000000" alt="GitHub Streak"/>
 </p>
 
 ---
 
-<h3 align="center">💭 Philosophy</h3>
-
 <p align="center">
-  <i>"Understand deeply. Build purposefully. Improve continuously."</i>
+  <img src="https://komarev.com/ghpvc/?username=yahyarezai&label=Profile%20views&color=0891B2&style=flat-square" alt="Profile views"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yahyarezai&label=Profile%20views&color=927B53&style=flat-square" alt="Profile views"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=100&section=footer" width="100%" alt="Footer"/>
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111113,50:40382C,100:927B53&height=100&section=footer" width="100%" alt="Footer"/>
-</p>
-
