@@ -1,23 +1,20 @@
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=200&section=header&text=Yahya%20Rezai&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=IT%20Student%20%7C%20Developer%20%7C%20Security%20Enthusiast&descAlignY=55&descSize=16" width="100%" alt="Header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111113,50:40382C,100:927B53&height=200&section=header&text=Beyond%20the%20Code.&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=Software%20%7C%20Systems%20%7C%20Security&descAlignY=55&descSize=17" width="100%" alt="Beyond the Code"/>
 </p>
 
 <p align="center">
-  <i>Building software. Exploring systems. Creating value.</i>
+  <a href="https://yahya-studio.online/"><img src="https://img.shields.io/badge/Portfolio-514537?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/yahyarezai"><img src="https://img.shields.io/badge/LinkedIn-514537?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://zovik.app/"><img src="https://img.shields.io/badge/Zovik-514537?style=flat-square&logo=googlechrome&logoColor=white" alt="Zovik"/></a>
 </p>
 
-<p align="center">
-  <a href="https://yahya-studio.online">
-    <img src="https://img.shields.io/badge/Portfolio-0891B2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/yahyarezai">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://zovik.app">
-    <img src="https://img.shields.io/badge/Zovik-238636?style=flat-square&logo=googlechrome&logoColor=white" alt="Zovik"/>
-  </a>
-</p>
+---
+### Hey, I'm Yahya,
+You might be here because of one of my projects:
+
+- 🌐 [**Zovik**](https://zovik.app/) — An independently developed digital product.
+- ⚡ [**ApplyGenie**](https://github.com/yahyarezai/ApplyGenie) — An AI-powered job application assistant built with Java and Spring Boot.
+- 👨‍💻 [**Yahya**](https://yahya-studio.online/) — My personal portfolio and other projects.
 
 ---
 
@@ -32,10 +29,6 @@ public class Yahya {
     String mindset  = "Learn. Build. Improve.";
 }
 ```
-
-I'm passionate about building practical software, understanding secure IT systems, and turning ideas into real-world products.
-
-My experience combines software development, networking, system configuration, hardware diagnostics, and hands-on technical problem-solving.
 
 ---
 
@@ -130,15 +123,6 @@ My experience combines software development, networking, system configuration, h
 
 ---
 
-## 🏆 Milestones
-
-- 🚀 Built and launched [Zovik](https://zovik.app).
-- 💻 Developed [ApplyGenie](https://github.com/yahyarezai/ApplyGenie) — AI-powered job application assistant.
-- 🛠️ Gaining practical experience in IT support, hardware, and system administration.
-- 🌱 Currently expanding my knowledge in network security, Linux, and backend development.
-
----
-
 <h3 align="center">💭 Philosophy</h3>
 
 <p align="center">
@@ -146,9 +130,10 @@ My experience combines software development, networking, system configuration, h
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yahyarezai&label=Profile%20views&color=0891B2&style=flat-square" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=yahyarezai&label=Profile%20views&color=927B53&style=flat-square" alt="Profile views"/>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=100&section=footer" width="100%" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111113,50:40382C,100:927B53&height=100&section=footer" width="100%" alt="Footer"/>
 </p>
+
