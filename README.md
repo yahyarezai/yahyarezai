@@ -36,7 +36,10 @@ You might be here because of one of my projects.
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌐 Zovik</h3>
+<h3>
+  <img src="./assets/zovik-logo.png" width="24" height="24" alt="Zovik Logo"/>
+  Zovik
+</h3>
 
 <img src="https://img.shields.io/badge/Live_Product-238636?style=flat-square" alt="Live Product"/>
 <img src="https://img.shields.io/badge/Private_Repository-30363D?style=flat-square" alt="Private Repository"/>
