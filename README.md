@@ -2,7 +2,7 @@
 <!-- ==================== HEADER ==================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1538,100:006B85&height=105&section=header&text=Beyond%20the%20Code.&fontSize=27&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn" width="100%" alt="Beyond the Code."/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=90&section=header&text=Beyond%20the%20Code.&fontSize=27&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Beyond the Code"/>
 </p>
 
 <!-- ==================== ANIMATED TEXT ==================== -->
@@ -109,3 +109,4 @@ More about my work at <a href="https://yahya-studio.online/">
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1538,100:006B85&height=70&section=footer" width="100%" alt=""/>
 </p>
+
