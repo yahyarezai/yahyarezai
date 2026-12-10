@@ -2,7 +2,7 @@
 <!-- ==================== HEADER ==================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=90&section=header&text=Beyond%20the%20Code.&fontSize=27&fontColor=FFFFFF&fontAlignY=30&animation=fadeIn" width="100%" alt="Beyond the Code."/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=120&section=header&text=Beyond%20the%20Code.&fontSize=27&fontColor=FFFFFF&fontAlignY=30&animation=fadeIn" width="100%" alt="Beyond the Code."/>
 </p>
 
 <!-- ==================== ANIMATED TEXT ==================== -->
@@ -77,7 +77,9 @@ An AI-powered job application assistant built with Java and Spring Boot, designe
 </tr>
 </table>
 
-More about my work at [yahya-studio.online](https://yahya-studio.online/).
+More about my work at <a href="https://yahya-studio.online/">
+  <img src="https://img.shields.io/badge/Yahya_Studio_Online-24292F?style=flat-square&logo=googlechrome&logoColor=white" height="20" alt="Yahya Studio Online"/>
+</a>
 
 ---
 
@@ -102,20 +104,8 @@ More about my work at [yahya-studio.online](https://yahya-studio.online/).
 
 ---
 
-<!-- ==================== GITHUB ACTIVITY ==================== -->
-
-## GitHub Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yahyarezai&theme=github-dark-blue&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=58A6FF&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B949E"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=yahyarezai&theme=default&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=0969DA&currStreakLabel=1F2328&sideLabels=1F2328&dates=475569"/>
-    <img src="https://streak-stats.demolab.com?user=yahyarezai&theme=default&hide_border=true&background=FFFFFF&ring=0969DA&fire=0969DA" alt="GitHub contribution streak"/>
-  </picture>
-</p>
-
 <!-- ==================== FOOTER ==================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=40&section=footer" width="100%" alt=""/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=80&section=footer" width="100%" alt=""/>
 </p>
