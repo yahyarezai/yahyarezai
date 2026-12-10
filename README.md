@@ -1,5 +1,10 @@
+
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Beyond the Code — Software, Systems and Security"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0891B2&height=200&section=header&text=Beyond%20the%20Code.&fontSize=50&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%" alt="Beyond the Code"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=700&height=45&lines=Software+Development;Networking+%26+Infrastructure;Cybersecurity+%26+Ethical+Hacking;Learn.+Build.+Improve." alt="Animated introduction"/>
 </p>
 
 <p align="center">
